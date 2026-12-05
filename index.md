@@ -26,4 +26,4 @@ The annual chart shows changes in average monthly recorded sales across the data
 
 **Project repository:** [Automobile Sales project](https://github.com/JonathanDaugbjerg/data-science-project)
 
-**Status:** Ongoing — the analysis and dashboard are prepared; the dashboard’s local browser review remains pending.
+**Status:** Completed.
