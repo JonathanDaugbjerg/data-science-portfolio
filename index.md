@@ -12,11 +12,13 @@ Python · pandas · data cleaning · descriptive statistics · Dash · Plotly ·
 
 **Research question:** How do monthly automobile sales differ between recession and non-recession periods, by vehicle type, and across a selected year range (1980–2023)?
 
-The project uses a synthetic automobile-sales course dataset. Across its 528 monthly records, mean recorded sales are 2,816.8 in non-recession rows and 648.5 in recession rows, a 77.0% lower mean in the recession rows. This is a descriptive difference in the dataset; it does not show that recession conditions caused the difference.
+> **Data and interpretation:** This is a synthetic course dataset, not real automobile-market data. The comparison is descriptive and does not show that recessions caused sales to fall.
+
+**Key finding:** Mean recorded sales were **2,816.8 in non-recession rows** and **648.5 in recession rows**. The recession-row mean was **77.0% lower than the non-recession mean**. The calculation compares the two group means across 415 non-recession records and 113 recession records.
 
 ![Mean recorded sales by recession status](assets/mean_sales_by_recession.svg)
 
-This chart compares the arithmetic mean for each recession status and shows the number of monthly records supporting each mean. The group sizes differ (415 non-recession rows and 113 recession rows), so the means summarize the records rather than represent weighted market totals.
+The chart shows the mean for each group and the number of monthly records behind it. These are averages of the dataset rows, not weighted market totals.
 
 ![Annual mean recorded automobile sales from 1980 through 2023](assets/annual_mean_sales.svg)
 
@@ -24,4 +26,4 @@ The annual chart shows changes in average monthly recorded sales across the data
 
 **Project repository:** [Automobile Sales project](https://github.com/JonathanDaugbjerg/data-science-project)
 
-**Status:** Ongoing — the analysis and dashboard are prepared; the dashboard’s local browser review and peer feedback are still pending.
+**Status:** Ongoing — the analysis and dashboard are prepared; the dashboard’s local browser review remains pending.
